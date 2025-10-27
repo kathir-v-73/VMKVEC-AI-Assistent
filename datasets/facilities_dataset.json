@@ -1,0 +1,36 @@
+{
+  "library": {
+    "name": "Central Library",
+    "description": "Spacious central library with over 60,000 volumes, 150+ print journals, and access to numerous e-resources including IEEE, Springer, and Elsevier databases. Digital library section with computer terminals.",
+    "location": "Library Block, near Main Block",
+    "timings": "8:00 AM - 8:00 PM (Monday to Saturday)",
+    "special_features": ["Digital Library", "Reference Section", "Periodical Section", "Book Bank"]
+  },
+  "sports": {
+    "description": "Comprehensive sports facilities including cricket ground, football field, basketball court, volleyball court, badminton courts, indoor stadium with table tennis, chess, and carrom facilities. Well-equipped gymnasium.",
+    "location": "Sports Complex at campus rear",
+    "coaching": "Available for various sports",
+    "achievements": "University level champions in cricket and athletics"
+  },
+  "labs": {
+    "description": "State-of-the-art laboratories for all departments with modern equipment and software. Computer labs with high-speed internet, specialized labs for each engineering discipline.",
+    "location": "Various Engineering Blocks",
+    "special_labs": ["Advanced Computing Lab", "VLSI Lab", "CAD/CAM Lab", "Thermal Engineering Lab", "Structural Testing Lab"]
+  },
+  "hostel": {
+    "description": "Separate hostels for boys and girls with modern amenities including Wi-Fi, reading rooms, recreation rooms, and hygienic dining facilities. 24/7 security and medical assistance.",
+    "location": "Hostel Complex in campus",
+    "capacity": "Boys - 500 students, Girls - 300 students",
+    "rooms": "Single, Double, and Triple occupancy options available"
+  },
+  "transport": {
+    "description": "College buses covering all major routes in and around Salem city for students and staff convenience.",
+    "routes": "Covering major areas of Salem and nearby towns",
+    "fee": "As per distance (₹5,000 - ₹15,000 per year approx)"
+  },
+  "cafeteria": {
+    "description": "Spacious and hygienic cafeteria serving nutritious and affordable food items. Separate vegetarian and non-vegetarian sections.",
+    "location": "Central location near main block",
+    "timings": "8:00 AM - 6:00 PM"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "B.Tech Programs": {
+    "Computer Science and Engineering": {
+      "annual_tuition_fee": "₹1,10,000",
+      "description": "4-year UG program focusing on software development, AI, ML, and computer systems",
+      "additional_fees": "₹15,000 (approx for other charges)",
+      "hostel_fees": "₹70,000 - ₹90,000 per year (depending on accommodation type)"
+    },
+    "Artificial Intelligence and Data Science": {
+      "annual_tuition_fee": "₹1,15,000",
+      "description": "4-year UG program specializing in AI, machine learning, and data analytics",
+      "additional_fees": "₹15,000 (approx for other charges)"
+    },
+    "Electronics and Communication Engineering": {
+      "annual_tuition_fee": "₹1,00,000",
+      "description": "4-year UG program in electronics, communication systems, and VLSI design",
+      "additional_fees": "₹15,000 (approx for other charges)"
+    },
+    "Mechanical Engineering": {
+      "annual_tuition_fee": "₹95,000",
+      "description": "4-year UG program covering design, thermal, and manufacturing engineering",
+      "additional_fees": "₹15,000 (approx for other charges)"
+    },
+    "Civil Engineering": {
+      "annual_tuition_fee": "₹95,000",
+      "description": "4-year UG program in structural, environmental, and construction engineering",
+      "additional_fees": "₹15,000 (approx for other charges)"
+    }
+  },
+  "M.Tech Programs": {
+    "Computer Science and Engineering": {
+      "annual_tuition_fee": "₹75,000",
+      "description": "2-year PG program with specialization in advanced computing",
+      "duration": "2 years"
+    },
+    "Structural Engineering": {
+      "annual_tuition_fee": "₹70,000",
+      "description": "2-year PG program in structural design and analysis",
+      "duration": "2 years"
+    }
+  },
+  "MBA Program": {
+    "Master of Business Administration": {
+      "annual_tuition_fee": "₹80,000",
+      "description": "2-year PG program in business management with various specializations",
+      "duration": "2 years"
+    }
+  }
+}

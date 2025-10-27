@@ -1,0 +1,42 @@
+{
+  "overview": {
+    "placement_rate": "85%",
+    "highest_package": "₹18 LPA",
+    "average_package": "₹4.5 LPA",
+    "recruiting_companies": "100+"
+  },
+  "top_recruiters": [
+    "TCS", "Infosys", "Wipro", "Cognizant", "Accenture", 
+    "IBM", "Amazon", "Zoho", "HCL", "Tech Mahindra",
+    "L&T", "Ashok Leyland", "Caterpillar", "Samsung"
+  ],
+  "department_wise_placements": {
+    "Computer Science and Engineering": {
+      "placement_rate": "92%",
+      "average_package": "₹5.2 LPA"
+    },
+    "Artificial Intelligence and Data Science": {
+      "placement_rate": "88%",
+      "average_package": "₹5.5 LPA"
+    },
+    "Electronics and Communication Engineering": {
+      "placement_rate": "82%",
+      "average_package": "₹4.2 LPA"
+    },
+    "Mechanical Engineering": {
+      "placement_rate": "78%",
+      "average_package": "₹3.8 LPA"
+    },
+    "Civil Engineering": {
+      "placement_rate": "75%",
+      "average_package": "₹3.5 LPA"
+    }
+  },
+  "training_programs": [
+    "Aptitude training",
+    "Technical skills development",
+    "Communication skills",
+    "Group discussion practice",
+    "Mock interviews"
+  ]
+}

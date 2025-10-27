@@ -1,0 +1,30 @@
+{
+  "total_faculty_count": 142,
+  "departments": {
+    "Computer Science & Engineering": {
+      "hod": "Dr. A. Example (HOD, CSE)",
+      "top_staff": [
+        "Prof. X",
+        "Dr. Y",
+        "Asst. Prof. Z"
+      ],
+      "faculty_count": 28
+    },
+    "Electronics & Communication Engineering": {
+      "hod": "Dr. B. Example (HOD, ECE)",
+      "top_staff": [
+        "Prof. E",
+        "Dr. F"
+      ],
+      "faculty_count": 22
+    },
+    "Mechanical Engineering": {
+      "hod": "Dr. C. Example (HOD, ME)",
+      "top_staff": [
+        "Prof. G",
+        "Dr. H"
+      ],
+      "faculty_count": 20
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "college_overview": {
+    "title": "Vinayaka Mission's Kirupananda Variyar Engineering College (VMKVEC)",
+    "summary": "VMKV Engineering College, established in 1987 in Salem, Tamil Nadu, is a premier institution affiliated with Vinayaka Mission's Research Foundation (Deemed to be University). The college offers undergraduate, postgraduate and doctoral programs across various engineering and technology disciplines. It is NAAC 'A' accredited and approved by AICTE.",
+    "history": "Founded in 1987 by the Vinayaka Mission's group to provide quality professional education in Salem region. Over the decades, it has expanded with modern infrastructure, advanced research centers, and experienced faculty members.",
+    "vision": "To be a center of excellence in technical education and research, nurturing engineers with ethical values and leadership qualities.",
+    "mission": "To provide quality education through innovative teaching methods, research opportunities, and industry collaborations to develop competent professionals.",
+    "contact": {
+      "phone": "+91-427-2347777, +91-427-2347888",
+      "email": "info@vmkvec.ac.in, principal@vmkvec.ac.in",
+      "website": "https://www.vmkvec.ac.in",
+      "address": "Seeragapadi, Salem - 636 308, Tamil Nadu, India"
+    },
+    "campus_map_blocks": {
+      "Main Block": "Administrative offices, Principal, Admission cell, Accounts department",
+      "Engineering Blocks": "Department labs, classrooms, HOD offices, Faculty rooms",
+      "Library Block": "Central library with digital resources, reading halls, and research section",
+      "Hostel Complex": "Separate hostels for boys and girls with modern amenities",
+      "Auditorium": "AC auditorium with 1000+ capacity for events and seminars",
+      "Sports Complex": "Playgrounds, indoor stadium, and gymnasium"
+    },
+    "accreditations": ["NAAC 'A' Grade", "AICTE Approved", "Affiliated to VMRF (Deemed to be University)"],
+    "ranking": "Ranked among top engineering colleges in Tamil Nadu by various ranking agencies"
+  }
+}
